@@ -1,6 +1,5 @@
 # 💫 About Me:
-I am currently working on computer vision and usage in drone/aerial imagery<br>I love data science, football, stats, cats, and philosophy<br>I love to learn something new 🤓 even if it is not related to my goals 😵 I am renowned for brainstorming 😌✨<br>Don't hesitate to share memes, spread dark humor, and join to discuss... anything Let's vibe in Discord. I am rou5534u ❤💙
-
+I am currently working on computer vision and usage in drone/aerial imagery<br>I love data science, football, stats, cats, and philosophy<br>I love to learn something new, even if it is not related to my goals. I am renowned for brainstorming 😌✨<br>
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/989017682890326047) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/hanaa-azhar-3445b5255/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/Vayentha101) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/20121382/hanaa-azhar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://twitter.com/hanaa_azhar) 
